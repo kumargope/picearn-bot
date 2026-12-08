@@ -619,3 +619,8 @@ A unique fine art painting of A landscape with mountains, rivers, oceans, or wat
 A unique fine art painting of A dramatic sea storm with ships, lighthouses, or rocky shores 4378
 A unique fine art painting of A bustling city street, ancient market, or Venetian canal 7118
 A unique fine art painting of A cozy indoor still life with vintage items, flowers, or books 3852
+A unique fine art painting of A landscape with mountains, rivers, oceans, or waterfalls 5929
+A unique fine art painting of A bustling city street, ancient market, or Venetian canal 1264
+A unique fine art painting of A portrait of a person from history or a fantasy figure 2068
+A unique fine art painting of A cozy indoor still life with vintage items, flowers, or books 1073
+A unique fine art painting of A dramatic sea storm with ships, lighthouses, or rocky shores 2401
