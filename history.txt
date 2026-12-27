@@ -714,3 +714,8 @@ A unique fine art painting of A portrait of a person from history or a fantasy f
 A unique fine art painting of A portrait of a person from history or a fantasy figure 5901
 A unique fine art painting of A serene nature scene like a deep forest, sunflower field, or autumn park 2796
 A unique fine art painting of A bustling city street, ancient market, or Venetian canal 2469
+A unique fine art painting of A landscape with mountains, rivers, oceans, or waterfalls 8328
+A unique fine art painting of A landscape with mountains, rivers, oceans, or waterfalls 2528
+A unique fine art painting of A serene nature scene like a deep forest, sunflower field, or autumn park 4153
+A unique fine art painting of A bustling city street, ancient market, or Venetian canal 2651
+A unique fine art painting of A bustling city street, ancient market, or Venetian canal 3031
